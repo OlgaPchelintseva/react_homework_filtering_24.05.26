@@ -29,7 +29,7 @@
 
 .info{
     text-decoration: none;
-    border: 1px solid rgb(35, 8, 75);
+    border: 1px solid rgb(23, 11, 41);
     padding: 5px 10px;
     background-color: rgb(35, 8, 75);
     color: white;
@@ -38,5 +38,32 @@
 }
 
 .info:hover{
+    background-color: rgb(94, 58, 148);
+}
+
+.filterBox{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+    margin: 40px;
+    font-size: 1.1rem;
+}
+
+.filter{
+    display: flex;
+    gap: 20px;
+}
+
+.btnReset{
+    background-color: rgb(35, 8, 75);
+    color: white;
+    padding: 5px 15px;
+    font-size: 1.1rem;
+    border: 1px solid rgb(35, 8, 75);
+    cursor: pointer;
+}
+
+.btnReset:hover{
     background-color: rgb(94, 58, 148);
 }

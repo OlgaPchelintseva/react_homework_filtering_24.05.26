@@ -7,7 +7,7 @@ header{
     justify-content: center;
     align-items: center;
     gap: 130px;
-    background-color: rgb(204, 181, 223);
+    background: linear-gradient(45deg, rgb(240, 221, 255), rgb(165, 65, 240), rgb(106, 7, 167));
     padding: 0 20px;
     font-size: 1.3rem;
     border-bottom: 1px solid rgb(70, 52, 92);
@@ -28,6 +28,6 @@ img{
     color: white;
 }
 .nav-link.active{
-    color: rgb(70, 52, 92);
+    color: rgb(239, 210, 255);
     font-weight: bold;
 }
